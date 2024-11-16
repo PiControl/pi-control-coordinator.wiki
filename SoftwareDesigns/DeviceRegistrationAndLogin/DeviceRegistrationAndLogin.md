@@ -1,1 +1,3 @@
-# Device Registration and Login
+## Activity Diagram
+
+![](images/DeviceRegistrationAndLogin-ActivitaDiagram.drawio.svg)
